@@ -130,22 +130,6 @@ const Certifications = () => {
                   </div>
                 </div>
                 
-                {/* Skills */}
-                <div>
-                  <h4 className="text-xs font-medium mb-2 text-muted-foreground uppercase tracking-wide">
-                    Skills Gained
-                  </h4>
-                  <div className="flex flex-wrap gap-1">
-                    {cert.skills.map((skill) => (
-                      <span 
-                        key={skill}
-                        className={`inline-flex items-center px-2 py-1 rounded-md text-xs border ${colors.bg} ${colors.text} ${colors.border}`}
-                      >
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
-                </div>
               </div>
             );
           })}

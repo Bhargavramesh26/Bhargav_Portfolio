@@ -29,7 +29,7 @@ const Index = () => {
       <footer className="bg-secondary-dark text-secondary-foreground py-8">
         <div className="container mx-auto px-4 text-center">
           <p className="mb-4">
-            © 2024 Alex Johnson. Built with React, TypeScript, and Tailwind CSS.
+            © 2024 Kancharla Bhargav Ramesh. Built with React, TypeScript, and Tailwind CSS.
           </p>
           <p className="text-sm text-muted-foreground">
             Designed and developed with ❤️ for creating meaningful connections and opportunities.

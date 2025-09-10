@@ -46,7 +46,7 @@ const Navigation = () => {
     // For now, we'll just show a toast
     const link = document.createElement('a');
     link.href = '#'; // Replace with actual resume PDF path
-    link.download = 'Alex_Johnson_Resume.pdf';
+    link.download = 'Kancharla_Bhargav_Ramesh_Resume.pdf';
     link.click();
   };
 
@@ -56,7 +56,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="text-xl font-bold text-gradient">
-            Alex Johnson
+            Kancharla Bhargav Ramesh
           </div>
 
           {/* Desktop Navigation */}

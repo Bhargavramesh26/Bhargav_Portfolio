@@ -6,7 +6,7 @@ const Resume = () => {
     // In a real application, you would have an actual PDF file
     const link = document.createElement('a');
     link.href = '#'; // Replace with actual resume PDF path
-    link.download = 'Alex_Johnson_Resume.pdf';
+    link.download = 'Kancharla_Bhargav_Ramesh_Resume.pdf';
     link.click();
   };
 
@@ -79,9 +79,9 @@ const Resume = () => {
                   <div className="space-y-4">
                     {/* Mock Resume Header */}
                     <div className="text-center border-b border-border pb-4">
-                      <h4 className="font-bold text-lg">ALEX JOHNSON</h4>
+                      <h4 className="font-bold text-lg">KANCHARLA BHARGAV RAMESH</h4>
                       <p className="text-sm text-muted-foreground">Aspiring AI/ML Engineer & Web Developer</p>
-                      <p className="text-xs text-muted-foreground">alex.johnson@email.com | +91 9876543210</p>
+                      <p className="text-xs text-muted-foreground">226m1a4226@bvcr.edu.in | +91 9182797915</p>
                     </div>
                     
                     {/* Mock Resume Sections */}

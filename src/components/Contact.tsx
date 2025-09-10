@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Phone, MapPin, Github, Linkedin, Twitter, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Github, Linkedin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -34,20 +34,26 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: Mail,
-      label: "Email",
-      value: "alex.johnson@email.com",
-      href: "mailto:alex.johnson@email.com"
+      label: "Domain Email",
+      value: "226m1a4226@bvcr.edu.in",
+      href: "mailto:226m1a4226@bvcr.edu.in"
+    },
+    {
+      icon: Mail,
+      label: "Personal Email",
+      value: "bhargav15032004@gmail.com",
+      href: "mailto:bhargav15032004@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 9876543210",
-      href: "tel:+919876543210"
+      value: "+91 9182797915",
+      href: "tel:+919182797915"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "Bangalore, India",
+      value: "Rajahmundry, India",
       href: "#"
     }
   ];
@@ -56,20 +62,14 @@ const Contact = () => {
     {
       icon: Github,
       label: "GitHub",
-      href: "https://github.com/alexjohnson",
+      href: "https://github.com/Bhargavramesh26",
       color: "hover:text-foreground"
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com/in/alexjohnson",
+      href: "https://www.linkedin.com/in/bhargav-ramesh-kancharla-78879b27a/",
       color: "hover:text-primary"
-    },
-    {
-      icon: Twitter,
-      label: "Twitter",
-      href: "https://twitter.com/alexjohnson",
-      color: "hover:text-accent"
     }
   ];
 

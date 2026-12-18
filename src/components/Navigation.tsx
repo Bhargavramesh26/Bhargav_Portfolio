@@ -2,8 +2,6 @@ import { useState, useEffect } from "react";
 import { Menu, X, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const RESUME_URL = "/Bhargav_Ramesh_Resume.pdf";
-
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
@@ -19,6 +17,7 @@ const Navigation = () => {
     { id: 'contact', label: 'Contact' }
   ];
 
+  // Handle scroll for active section
   useEffect(() => {
     const handleScroll = () => {
       const sections = navItems.map(item => document.getElementById(item.id));
@@ -42,37 +41,52 @@ const Navigation = () => {
     setIsMenuOpen(false);
   };
 
+  const downloadResume = () => {
+    // In a real application, you would have an actual PDF file
+    // For now, we'll just show a toast
+    const link = document.createElement('a');
+    link.href = '#'; // Replace with actual resume PDF path
+    link.download = 'Kancharla_Bhargav_Ramesh_Resume.pdf';
+    link.click();
+  };
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
+          {/* Logo */}
           <div className="text-xl font-bold text-gradient">
             Kancharla Bhargav Ramesh
           </div>
 
+          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
                 className={`text-sm font-medium transition-colors hover:text-primary ${
-                  activeSection === item.id
-                    ? 'text-primary'
+                  activeSection === item.id 
+                    ? 'text-primary' 
                     : 'text-muted-foreground'
                 }`}
               >
                 {item.label}
               </button>
             ))}
-
-            <Button asChild size="sm" className="btn-gradient">
-              <a href={RESUME_URL} download="Bhargav_Ramesh_Resume.pdf">
-                <Download className="w-4 h-4 mr-2" />
-                Resume
-              </a>
+            
+            {/* Resume Download Button */}
+            <Button 
+              onClick={downloadResume}
+              size="sm" 
+              className="btn-gradient"
+            >
+              <Download className="w-4 h-4 mr-2" />
+              Resume
             </Button>
           </div>
 
+          {/* Mobile Menu Button */}
           <Button
             variant="ghost"
             size="icon"
@@ -83,6 +97,7 @@ const Navigation = () => {
           </Button>
         </div>
 
+        {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="md:hidden py-4 border-t border-border animate-fade-in">
             <div className="space-y-2">
@@ -99,13 +114,16 @@ const Navigation = () => {
                   {item.label}
                 </button>
               ))}
-
+              
+              {/* Mobile Resume Button */}
               <div className="px-4 pt-4 border-t border-border">
-                <Button asChild size="sm" className="w-full btn-gradient">
-                  <a href={RESUME_URL} download="Bhargav_Ramesh_Resume.pdf">
-                    <Download className="w-4 h-4 mr-2" />
-                    Download Resume
-                  </a>
+                <Button 
+                  onClick={downloadResume}
+                  size="sm" 
+                  className="w-full btn-gradient"
+                >
+                  <Download className="w-4 h-4 mr-2" />
+                  Download Resume
                 </Button>
               </div>
             </div>
